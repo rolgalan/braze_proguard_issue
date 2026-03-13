@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="com_braze_api_key" translatable="false">YOUR_BRAZE_API_KEY</string>
+    <string name="com_braze_custom_endpoint" translatable="false">YOUR_BRAZE_SDK_ENDPOINT</string>
+</resources>
